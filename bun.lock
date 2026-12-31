@@ -6,7 +6,7 @@
       "name": "@sudobility/music_codecs",
       "devDependencies": {
         "@eslint/js": "~9.39.5",
-        "@sudobility/music_types": "^0.13.74",
+        "@sudobility/music_types": "^0.13.75",
         "@sudobility/types": "^1.11.3",
         "@tonejs/midi": "~2.0.28",
         "@types/jsdom": "~30.0.0",
@@ -23,7 +23,7 @@
         "vitest": "~4.1.12",
       },
       "peerDependencies": {
-        "@sudobility/music_types": "^0.13.74",
+        "@sudobility/music_types": "^0.13.75",
       },
     },
   },
@@ -110,7 +110,7 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/music_types": ["@sudobility/music_types@0.13.74", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.74/dbbe0d565fb0eaf26d7c1bd4edad98aa6f0d1f59", { "peerDependencies": { "@sudobility/types": "^1.11.3", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-UeBcTDe4ArdZFCqiWH1O/ZAMvWr2Ziz08H0Xxav6OlJF0JmV62CeWCFG46Z10io9579TdO7MtQMUjICXOI5aMA=="],
+    "@sudobility/music_types": ["@sudobility/music_types@0.13.75", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.75/0b4265425f8d6fc9cfed80dde80d47051ef8840c", { "peerDependencies": { "@sudobility/types": "^1.11.3", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-xJhzb4UYfHskXpIKMD5ByKaOphvo6KZp1bs2980VGkLLadOh41fg4iugBBseOoKdKvjh1Zv3TkymeH5u2ex8xg=="],
 
     "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
